@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/png" href="logo_pagina.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culichi Details | Detallado Automotriz</title>
+    <script src="https://cdn.tailwindcss.com"></script> <!-- Scrip para usar los diseños desde tailwindcss como si fuera boostrap en ves de modificar archivo css -->
+    <!-- Para que funcione el carrucel de imagenes -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- este es el link para usar los iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> <script> 
+        // Configuramos los colores del logo en Tailwind
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        culichiRed: '#e64245',
+                        culichiGreen: '#0b863e',
+                        culichiDark: '#0d0f13',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-culichiDark text-gray-100 font-sans">
+    <!--Barra de navegacion-->
+    <nav class="border-gray-800p p-3 flex justify-between items-center sticky top-0 bg-culichiDark/90 backdrop-blur-md z-50">
+        <div class="flex items-center gap-2">
+            <div class="w-11 h-11 bg-white rounded-full flex items-center justify-center font-bold text-culichiRed overflow-hidden">
+                <img src="logo_culichi_details.jpeg" alt="Culichi Details">
+            </div>
+            <span class="text-xl font-black tracking-tighter uppercase italic">Culichi <span class="text-culichiRed">Details</span></span>
+        </div>
+    </nav>
+
+    <!--Video debajo de la barra de navegacion tambien llamado Hero Section-->
+    <header class="relative min-h-[70vh] flex items-center justify-center overflow-hidden px-6 text-center">
+        
+        <video autoplay muted loop playsinline 
+            class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="video_fondo.mp4" type="video/mp4">
+        </video>
+        <!--Filtro negro para el video-->
+        <div class="absolute inset-0 bg-black/85 z-10"></div>
+
+        <div class="relative z-20 max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-black mb-6 italic uppercase leading-tight">
+                Para los Verdaderos Amantes del <br> 
+                <span class="text-culichiRed">Cuidado Automotriz</span>
+            </h1>
+            
+            <p class="text-gray-200 text-lg mb-10 max-w-2xl mx-auto">
+                Servicio de detallado Automotriz en Culiacan 100% a Domicilio. 
+                Productos y Tecnicas Profecionales.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#servicios" class="bg-white text-black px-8 py-3 rounded-lg font-bold hover:bg-gray-200 transition shadow-lg">
+                    Ver Servicios
+                </a>
+                <a href="#galeria" class="border-2 border-culichiRed text-white px-8 py-3 rounded-lg font-bold hover:bg-culichiRed transition shadow-lg">
+                    Galería
+                </a>
+                <a href="#nosotros" class="bg-white text-black px-8 py-3 rounded-lg font-bold hover:bg-gray-200 transition shadow-lg">
+                    Sobre nosotros
+                </a>
+            </div>
+        </div>
+    </header>
+    
+<!--Tarjetas de los servicios-->
+<section id="servicios" class="py-20 px-6 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold mb-12 border-l-4 border-culichiRed pl-4">NUESTROS SERVICIOS</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!--Tarjeta 1-->
+        <div onclick="openModal('Wahs and Wax', '1100', '1300', '1500')" class="bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col h-full cursor-pointer">
+            <div class="flex-grow">
+                <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                    Wash <span class="text-culichiRed group-hover:text-white">&</span> Wax
+                </h3>
+                <ul class="space-y-3 mb-6 text-sm">
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Prelavado.</li>
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de exterior a detalle.</li>
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de rines (Cara del rin e interior del rin).</li>
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Descontaminacion de pintura con quimico y manual (Removedor de hierro + clay bar).</li>
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Aplicacion de cera o sellador con duracion de 4-6 meses.</li>
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Brillo en llantas.</li>
+                </ul>
+
+                <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2 mb-6">
+                    <p class="text-[10px] text-white font-bold uppercase italic">
+                        <i class="fas fa-plus mr-1"></i> Incluye limpieza básica interior
+                    </p>
+            </div>
+            </div>
+            <div class="mt-auto">
+                <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SEDAN</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic tracking-tighter">$1100</span>
+                            <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SUV</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic tracking-tighter">$1300</span>
+                            <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">FAMILIAR/PICK UP</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic tracking-tighter">$1500</span>
+                            <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Tarjeta 2-->
+        <div onclick="openModal('Abrillantado', '2300', '2500', '2700')" class="bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col h-full cursor-pointer">
+            <div class="flex-grow">
+                <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                    Abrillantado
+                </h3>
+                <ul class="space-y-3 mb-6 text-sm">
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Lavado exterior a detalle.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de rines (Cara del rin e interior del rin).</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Descontaminacion de pintura con quimico y manual (Removedor de hierro + clay bar).</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Abrillantado de pintura a un paso.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Aplicacion de cera o sellador con duracion de 4-6 meses (Se puede aplicar ceramico de 1 año con costo extra).</li>
+                </ul>
+                <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2 mb-6">
+                    <p class="text-[10px] text-white font-bold uppercase italic"><i class="fas fa-plus mr-1"></i> Incluye limpieza básica interior</p>
+                </div>
+            </div>
+            <div class="mt-auto">
+                <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SEDAN</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic tracking-tighter">$2300</span>
+                            <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SUV</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic tracking-tighter">$2500</span>
+                            <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">FAMILIAR/PICK UP</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic tracking-tighter">$2700</span>
+                            <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Tarjeta 3-->
+        <div onclick="openModal('Correccion de Pintura', 'Cotizar', 'Cotizar', 'Cotizar')" class="bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col h-full cursor-pointer">
+            <div class="flex-grow">
+                <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                    Correccion de <span class="text-culichiRed group-hover:text-white">Pintura</span>
+                </h3>
+                <ul class="space-y-3 mb-6 text-sm">
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Lavado exterior a detalle.</li>
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de rines (Cara del rin e interior del rin).</li>
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Descontaminacion de pintura con quimico y manual (Removedor de hierro + clay bar).</li>
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Correccion de pintura en 2 o 3 pasos segun el resultado que el cliente busque.</li>
+                <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Aplicacion de ceramico (Recomendado para proteger el trabajo de correccion) puede ser de 1 y 3 años.</li>
+                </ul>
+
+                <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2 mb-6">
+                    <p class="text-[10px] text-white font-bold uppercase italic">
+                        <i class="fas fa-plus mr-1"></i> Incluye limpieza básica interior
+                    </p>
+                </div>
+            </div>
+            <div class="mt-auto">
+                <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                <div class="space-y-4">
+                    <span class="text-1xl font-black text-white italic tracking-tighter uppercase">Nota de Cotización</span>
+                    <div class="flex items-start gap-2 bg-white/5 p-3 rounded-lg border-l-2 border-culichiRed">
+                        <i class="fas fa-info-circle text-culichiRed mt-1 text-xs"></i>
+                        <p class="text-[11px] text-gray-400 leading-relaxed">
+                        El costo final se determina tras una inspección técnica. Puede variar según el <span class="text-white font-bold">estado de la pintura</span>, el número de <span class="text-white font-bold">pasos de corrección</span> necesarios y el nivel de <span class="text-white font-bold">protección cerámica</span> seleccionado.
+                    </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Tarjeta 4-->
+        <div onclick="openModal('Lavado de Mantenimiento', '380', '420', '460')" class="bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col h-full cursor-pointer">
+            <div class="flex-grow">
+                <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                    Lavado de <span class="text-culichiRed group-hover:text-white">Mantenimiento</span>
+                </h3>
+                <ul class="space-y-3 mb-6 text-sm">
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Prelavado si se requiere.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de carroceria y rines.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Brillo en llantas.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza de vidrios interior y exterior.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Sopleteado con compresor de aire.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Aspirado.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza de platicos interiores.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Aplicacion de cera (Tu auto siempre estara encerado).</li>
+                </ul>
+                <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2 mb-6">
+                    <p class="text-[10px] text-white font-bold uppercase italic"><i class="fas fa-wind mr-1"></i> Recupera el aspecto original</p>
+                </div>
+            </div>
+            <div class="mt-auto">
+                <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SEDAN</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic">$380</span>
+                            <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SUV</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic">$420</span>
+                            <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">FAMILIAR/PICK UP</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic">$460</span>
+                            <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Tarjeta 5-->
+        <div onclick="openModal('Limpieza de Interior Detallada', '700', '850', '950')" class="bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col h-full cursor-pointer">
+            <div class="flex-grow">
+                <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                    Limpieza de Interior<span class="text-culichiRed group-hover:text-white"> Detallada</span>
+                </h3>
+                <ul class="space-y-3 mb-6 text-sm">
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza basica de asientos (No lavado).</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza de alfombra con compresor de aire y aspradora.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza y acondicionador de plasticos interiores.</li>
+                </ul>
+                <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2 mb-6">
+                    <p class="text-[10px] text-white font-bold uppercase italic"><i class="fas fa-car mr-1"></i> Para autos con suciedad ligera</p>
+                </div>
+            </div>
+            <div class="mt-auto">
+                <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SEDAN</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic">$700</span>
+                            <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SUV</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic">$850</span>
+                            <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">FAMILIAR/PICK UP</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic">$950</span>
+                            <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Tarjeta 6-->
+        <div onclick="openModal('Lavado y detallado de interiores', '2200', '2300', '2600')" class="bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col h-full cursor-pointer">
+            <div class="flex-grow">
+                <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                    Lavado y Detallado <span class="text-culichiRed group-hover:text-white">De Interiores</span>
+                </h3>
+                <ul class="space-y-3 mb-6 text-sm">
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de asientos (Inyeccion-succion).</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza y lavado de alfombra.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza y acondicionador de plasticos interiores.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza de puertas y reposabrazos.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Cinturones (Vapor).</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Cielo.</li>
+                </ul>
+                <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2 mb-6">
+                    <p class="text-[10px] text-white font-bold uppercase italic"><i class="fas fa-plus mr-1"></i> Cajuela incluida</p>
+                </div>
+            </div>
+            <div class="mt-auto">
+                <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SEDAN</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic">$2200</span>
+                            <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">SUV</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic">$2300</span>
+                            <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-1xl font-black text-white italic tracking-tighter">FAMILIAR/PICK UP</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                            <span class="text-2xl font-black text-white italic">$2600</span>
+                            <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Tarjeta 7-->
+        <div onclick="openModal('Detailing Exterior', '400', '450', '550')" class="md:col-span-3 bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col cursor-pointer">
+        
+            <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-8 group-hover:text-culichiRed transition-colors">
+                Detailing <span class="text-culichiRed group-hover:text-white">Exterior</span>
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                
+                <div class="flex-grow">
+                    <ul class="space-y-3 mb-6 text-sm">
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Prelavado (Se utiliza un quimico alcalino para aflojar suciedad pegada).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Lavado exterior a detalle.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Lavado de rines (Cara del rin e interior del rin).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Limpieza de emblemas y parrillas.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Aplicacion de ceramic spray o spray wax con duracion de 2-3 meses.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Brillo en llantas.</li>
+                    </ul>
+
+                    <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2">
+                        <p class="text-[10px] text-white font-bold uppercase italic">
+                            <i class="fas fa-wind mr-1"></i> Secado con aire
+                        </p>
+                    </div>
+                </div>
+                <div class="mt-auto">
+                    <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                    <div class="space-y-4">
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">SEDAN</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic">$400</span>
+                                <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">SUV</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic">$450</span>
+                                <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">FAMILIAR/PICK UP</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic">$550</span>
+                                <span class="text-culichiRed font-bold text-[10px]">MXN</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!--Fin de las tarjetas de servicios-->
+</section>
+
+<!--SECCION DE PAQUETES DE LAVADO-->
+<section id="paquetes" class="py-20 px-6 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold mb-12 border-l-4 border-culichiRed pl-4">NUESTROS PAQUETES</h2>
+
+    <!--DIV principal-->
+    <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!--Paquete 1-->
+        <div onclick="openModal('Paquete STARTING', '1000', '1200', '1400')" class="relative bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col h-full cursor-pointer">
+            <!--MENSAJE DE SERVICIO NUEVO-->
+            <div class="absolute -top-3 right-6 z-30">
+                <span class="bg-culichiRed text-white text-[10px] font-black uppercase italic py-1.5 px-4 rounded-sm shadow-[0_0_15px_rgba(229,25,33,0.5)] border-b-2 border-white/20">
+                    ¡Paquete STARTING!
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-15">
+                <div class="flex-grow">
+                    <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                        Limpieza <span class="text-culichiRed group-hover:text-white">Interior</span> Detallada
+                    </h3>
+                    
+                    <ul class="space-y-3 mb-6 text-sm">
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza básica de asientos (No lavado).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza detallada de alfombra con compresor de aire y aspiradora.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza a detalle y acondicionador de plasticos interiores.</li>
+                    </ul>
+
+                </div>
+
+                <div class="flex-grow">
+                    <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                        Detailing <span class="text-culichiRed group-hover:text-white">Exterior</span> 
+                    </h3>
+                    <ul class="space-y-3 mb-6 text-sm">
+                    <li><i class="fas text-culichiRed mr-2 text-[8px]"></i></li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Prelavado (Se utiliza un quimico alcalino para aflojar suciedad pegada).</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de exterior a detalle.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de rines (Cara del rin e interior del rin).</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza de emblemas y parrillas.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Aplicacion de ceramic spray o spray wax con duracion de 2-3 meses.</li>
+                    <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Brillo en llantas.</li>
+                    </ul>
+
+                    <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2 mb-6">
+                        <p class="text-[10px] text-white font-bold uppercase italic">
+                            <i class="fas fa-plus mr-1"></i> Secado con aire
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="mt-auto">
+                    <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                    <div class="space-y-4">
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">SEDAN</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic tracking-tighter">$1000</span>
+                                <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">SUV</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic tracking-tighter">$1200</span>
+                                <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">FAMILIAR/PICK UP</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic tracking-tighter">$1400</span>
+                                <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Paquete 2-->
+        <div onclick="openModal('Paquete DECON', '1650', '1900', '2200')" class="relative bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col h-full cursor-pointer">
+            <!--MENSAJE DE SERVICIO NUEVO-->
+            <div class="absolute -top-3 right-6 z-30">
+                <span class="bg-culichiRed text-white text-[10px] font-black uppercase italic py-1.5 px-4 rounded-sm shadow-[0_0_15px_rgba(229,25,33,0.5)] border-b-2 border-white/20">
+                    ¡Paquete DECON!
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-15">
+                <div class="flex-grow">
+                    <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                        Limpieza <span class="text-culichiRed group-hover:text-white">Interior</span> Detallada
+                    </h3>
+                    
+                    <ul class="space-y-3 mb-6 text-sm">
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza básica de asientos (No lavado).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza detallada de alfombra con compresor de aire y aspiradora.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza a detalle y acondicionador de plasticos interiores.</li>
+                    </ul>
+
+                </div>
+
+                <div class="flex-grow">
+                    <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                        Wash <span class="text-culichiRed group-hover:text-white">&</span> Wax
+                    </h3>
+
+                    <ul class="space-y-3 mb-6 text-sm">
+                        <li><i class="fas text-culichiRed mr-2 text-[8px]"></i></li><!--VACIOS PARA DAR ALINEACION CON LOS DEL OTRO LADO-->
+                        <li><i class="fas text-culichiRed mr-2 text-[8px]"></i></li><!--VACIOS PARA DAR ALINEACION CON LOS DEL OTRO LADO-->
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de exterior a detalle.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de rines (Cara del rin e interior del rin).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Descontaminacion de pintura con quimico y manual (Removedor de hierro + clay bar).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Aplicacion de cera o sellador con duracion de 4-6 meses.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Brillo en llantas.</li>
+                    </ul>
+
+                    <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2 mb-6">
+                        <p class="text-[10px] text-white font-bold uppercase italic">
+                            <i class="fas fa-car mr-1"></i> Para autos con suciedad ligera
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="mt-auto">
+                    <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                    <div class="space-y-4">
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">SEDAN</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic tracking-tighter">$1650</span>
+                                <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">SUV</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic tracking-tighter">$1900</span>
+                                <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">FAMILIAR/PICK UP</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic tracking-tighter">$2200</span>
+                                <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Paquete 3-->
+        <div onclick="openModal('Paquete ALGO BIEN', '4300', '4600', '4950')" class="relative bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-culichiRed transition-all duration-300 group hover:-translate-y-2 flex flex-col h-full cursor-pointer">
+            <!--MENSAJE DE SERVICIO NUEVO-->
+            <div class="absolute -top-3 right-6 z-30">
+                <span class="bg-culichiRed text-white text-[10px] font-black uppercase italic py-1.5 px-4 rounded-sm shadow-[0_0_15px_rgba(229,25,33,0.5)] border-b-2 border-white/20">
+                    ¡Paquete ALGO BIEN!
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-15">
+                <div class="flex-grow">
+                    <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                        Limpieza <span class="text-culichiRed group-hover:text-white">Y Detallado</span> De Interior
+                    </h3>
+                    
+                    <ul class="space-y-3 mb-6 text-sm">
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de asientos (Inyeccion-succion).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza y lavado de alfombra.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza y acondicionador de plasticos interiores.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Limpieza de puertas y reposabrazos.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Cinturones (Vapor).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Cielo.</li>
+                    </ul>
+
+                    <div class="bg-culichiRed/10 border-l-2 border-culichiRed p-2 mb-6">
+                        <p class="text-[10px] text-white font-bold uppercase italic">
+                            <i class="fas fa-plus mr-1"></i> Cajuela incluida
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="flex-grow">
+                    <h3 class="text-3xl font-black italic uppercase tracking-tighter text-white mb-4 group-hover:text-culichiRed transition-colors">
+                        Abrillantado <span class="text-culichiRed group-hover:text-white"></span>
+                    </h3>
+
+                    <ul class="space-y-3 mb-6 text-sm">
+                        <li><i class="fas text-culichiRed mr-2 text-[8px]"></i></li><!--VACIOS PARA DAR ALINEACION CON LOS DEL OTRO LADO-->
+                        <li><i class="fas text-culichiRed mr-2 text-[8px]"></i></li><!--VACIOS PARA DAR ALINEACION CON LOS DEL OTRO LADO-->
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Lavado exterior a detalle.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Lavado de rines (Cara del rin e interior del rin).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Descontaminacion de pintura con quimico y manual (Removedor de hierro + clay bar).</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i> Abrillantado de pintura a un paso.</li>
+                        <li><i class="fas fa-circle text-culichiRed mr-2 text-[8px]"></i>Aplicacion de cera o sellador con duracion de 4-6 meses (Se puede aplicar ceramico de 1 año con costo extra).</li>
+                    </ul>
+                </div>
+                
+                <div class="mt-auto">
+                    <div class="h-1 w-12 bg-culichiRed rounded-full group-hover:w-full transition-all duration-500 mb-6"></div>
+                    <div class="space-y-4">
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">SEDAN</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic tracking-tighter">$4300</span>
+                                <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">SUV</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic tracking-tighter">$4600</span>
+                                <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-1xl font-black text-white italic tracking-tighter">FAMILIAR/PICK UP</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-gray-500 text-[10px] font-bold uppercase italic">Desde</span>
+                                <span class="text-2xl font-black text-white italic tracking-tighter">$4950</span>
+                                <span class="text-culichiRed font-bold text-[10px] uppercase">mxn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+</section>
+
+<!--SECCION DE SOBRE NOSOTROS-->
+<section id="nosotros" class="py-24 px-6 bg-black relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-culichiRed/5 -skew-x-12 transform translate-x-20"></div>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        
+        <div class="relative group">
+            <div class="absolute -bottom-4 -left-4 w-full h-full border-2 border-culichiRed rounded-2xl z-0 group-hover:bottom-0 group-hover:left-0 transition-all duration-500"></div>
+            
+            <div class="relative z-10 overflow-hidden rounded-2xl bg-gray-900 aspect-video lg:aspect-square flex items-center justify-center border border-gray-800">
+                <img src="imagen_about_us.jpeg" alt="Detallador trabajando" class="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-700">
+  
+            </div>
+        </div>
+
+        <div class="space-y-8 relative z-10">
+            <div class="space-y-2">
+                <span class="text-culichiRed font-black uppercase tracking-widest text-3x1 md:text-4xl italic">¿Quién Soy?</span>
+            </div>
+
+            <div class="space-y-4 text-gray-400 leading-relaxed">
+                <p>
+                    Soy Juan Gastelum, detallador automotriz en la ciudad de Culiacán. Trabajo totalmente a domicilio, cuento con una van equipada con todo lo necesario para realizar trabajos con resultados de estudio, diseñada para llevar comodidad, calidad y resultados reales hasta donde estés.
+                <p>
+                    Mi enfoque es simple: trabajo detallado, con procesos correctos y con el cuidado que tu vehículo merece, logrando resultados visibles y de calidad.
+            </div>
+
+            <div class="grid grid-cols-2 gap-6 pt-4">
+                <div class="border-l-2 border-culichiRed pl-4">
+                    <div class="text-2xl font-black text-white italic uppercase">Premium</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-widest">Productos de Grado Mundial</div>
+                </div>
+                <div class="border-l-2 border-culichiRed pl-4">
+                    <div class="text-2xl font-black text-white italic uppercase">Garantizado</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-widest">Logrando el Mejor Resultado</div>
+                </div>
+            </div>
+
+            <div class="pt-4">
+                <a href="#servicios" class="inline-block bg-white text-black px-8 py-3 font-black italic uppercase text-sm hover:bg-culichiRed hover:text-white transition-all duration-300 rounded-sm">
+                    Ver mi trabajo
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<!--FIN DE SECCION SOBRE NOSOTROS-->
+
+<!--SECCION DE CARRUCEL DE IMAGENES-->
+<section id="galeria" class="py-24 px-6 bg-zinc-950">
+    <div class="max-w-6xl mx-auto">
+        <p class="text-culichiRed font-black uppercase tracking-widest text-sm mb-2">Resultados Reales</p>
+        <h2 class="text-4xl md:text-5xl font-black mb-12 italic uppercase text-white">El Poder del <span class="text-culichiRed">Detallado</span></h2>
+
+        <div class="swiper mySwiper pb-12">
+            <div class="swiper-wrapper">
+                
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel1.jpeg" alt="Interior" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel2.jpeg" alt="Exterior" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel3.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel4.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel5.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel6.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel7.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel8.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel9.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel10.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                    <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel11.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                    <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel12.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel13.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel14.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel15.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+            
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel16.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel17.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel18.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel19.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel20.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel21.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel22.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel23.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="foto_carrucel24.jpeg" alt="Corrección" class="w-full h-64 object-cover">
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next !text-culichiRed"></div>
+            <div class="swiper-button-prev !text-culichiRed"></div>
+        </div>
+    </div>
+</section>
+<!--FIN SECCION CARRUCEL DE IMAGENES-->
+
+    <!--CRUD QUE LLENARA EL USUARIO/TAMBIEN LLAMADO MODAL, hace una pestaña emergente que bloquea la interaccion con todo lo demas que no sea el crud y el hidden lo mantiene oculto hasta dar click en la tarjeta-->
+    <div id="orderModal" class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-black/90 backdrop-blur-sm p-4">
+        <div class="bg-gray-900 border border-gray-800 p-8 rounded-2xl max-w-md w-full relative">
+            <!--BOTON X PARA CERRAR FORMULARIO-->
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-white-500 hover:text-white">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <h3 class="text-2xl font-black italic text-white uppercase mb-6">Solicitar <span class="text-culichiRed">Servicio</span></h3>
+            <!--Formulario de whatsApp-->
+            <form id="whatsappForm" class="space-y-4">
+                <div>
+                    <label class="block text-[10px] text-white-500 uppercase font-black mb-1">Tu Nombre</label>
+                    <input type="text" id="custName" required class="w-full bg-black border border-gray-800 rounded-lg p-3 text-white focus:border-culichiRed outline-none transition-colors">
+                </div>
+                
+                <div>
+                    <label class="block text-[10px] text-white-500 uppercase font-black mb-1">Colonia</label>
+                    <input type="text" id="custLocation" required class="w-full bg-black border border-gray-800 rounded-lg p-3 text-white focus:border-culichiRed outline-none transition-colors">
+                </div>
+
+
+                <div class="grid grid-cols-1 gap-3">
+                    <label class="block text-[10px] text-white-500 uppercase font-black mb-1">Tipo De Carro</label>
+                    <button type="button" id="btnSedan" class="bg-white/5 border border-gray-700 p-2 rounded-xl text-white hover:bg-culichiRed"></button>
+                    
+                    <button type="button" id="btnSuv" class="bg-white/5 border border-gray-700 p-2 rounded-xl text-white hover:bg-culichiRed"></button>
+                    
+                    <button type="button" id="btnPickup" class="bg-white/5 border border-gray-700 p-2 rounded-xl text-white hover:bg-culichiRed"></button>
+                </div>
+
+                <!--Este input guarda el nombre del servicio-->
+                <input type="hidden" id="selectedService">
+                <input type="hidden" id="precioGuardado">
+
+                <button type="submit" class="w-full bg-culichiRed text-white font-black py-4 uppercase italic tracking-widest hover:bg-white hover:text-black transition-all duration-300 rounded-lg mt-4">
+                    Enviar WhatsApp <i class="fab fa-whatsapp ml-2"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!--PARTE DE SCRIP PARA QUE FUNCIONE EL CRUD-->
+    <script>
+        const modal = document.getElementById('orderModal');
+        const serviceInput = document.getElementById('selectedService');
+
+        let precioSeleccionado = "";
+
+        //Función para abrir el modal y saber qué servicio eligió
+        function openModal(serviceName, p1, p2, p3) {
+            serviceInput.value = serviceName; // Guardamos el nombre del servicio
+
+            //botones
+            document.getElementById('btnSedan').innerText = "SEDAN - " + p1;
+            document.getElementById('btnSuv').innerText = "SUV - " + p2;
+            document.getElementById('btnPickup').innerText = "Pickup - " + p3; 
+
+            //aqui le digo a cada boton que precio debe guardar cuando se le haga click
+            document.getElementById('btnSedan').onclick = function() {seleccionarPrecio(p1,"SEDAN", 'btnSedan');};
+            document.getElementById('btnSuv').onclick = function() {seleccionarPrecio(p2, "SUV", 'btnSuv');};
+            document.getElementById('btnPickup').onclick = function() {seleccionarPrecio(p3,"PICKUP", 'btnPickup');};
+
+            modal.classList.remove('hidden'); //Mostramos el modal
+        }
+
+        //funcion para guardar los precios y dar efecto cuando seleccionas un precio
+        function seleccionarPrecio(precio, tipo ,idBoton) {
+            precioSeleccionado =tipo + " - " + precio;//guardo el precio en la variable precio
+
+            // Quitamos el color rojo de todos los botones para "limpiar"
+            const botones = ['btnSedan', 'btnSuv', 'btnPickup'];
+            botones.forEach(id => {
+                document.getElementById(id).classList.remove('bg-culichiRed');
+                document.getElementById(id).classList.add('bg-white/5');
+            });
+
+            // Pintamos de rojo el que seleccionaron
+            document.getElementById(idBoton).classList.add('bg-culichiRed');
+            document.getElementById(idBoton).classList.remove('bg-white/5');
+        }
+
+
+        //Función para cerrar el modal
+        function closeModal() {
+            modal.classList.add('hidden');
+            precioSeleccionado = "";//esto es para que se limpien los precios al finalizar
+        }
+
+        //El Envío del formulario
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // Evita que la página se recargue
+
+            // Capturamos los valores que escribió el cliente
+            const nombre = document.getElementById('custName').value;
+            const colonia = document.getElementById('custLocation').value;
+            const precio = precioSeleccionado;
+            const servicio = serviceInput.value;
+
+            //validacion para que elija precio
+            if(precioSeleccionado === ""){
+                alert("Por favor, seleccione su tipo de carro para confirmar el precio");
+                return;
+            }
+
+            // Tu número de teléfono (Cámbialo por el real)
+            const telefono = "+526674185904"; 
+
+            //mensaje para WhatsApp con espacios y saltos de línea (%0A)
+            const mensaje = `¡Hola! Me interesa un servicio:%0A%0A` +
+                            `*Servicio:* ${servicio}%0A` +
+                            `*Precio:* ${precio}%0A` +
+                            `*Nombre:* ${nombre}%0A` +
+                            `*Colonia:* ${colonia}%0A`;
+
+            //URL final
+            const url = `https://wa.me/${telefono}?text=${mensaje}`;
+
+            // Abrimos WhatsApp en una nueva pestaña
+            window.open(url, '_blank');
+            closeModal();
+        });
+    </script>
+    
+    <!--Scrip para que se mueva solo el carrucel de imagenes-->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1,       // 1 foto en celular
+            spaceBetween: 20,       // Espacio entre tarjetas
+            loop: true,             // Infinito
+            autoplay: {
+                delay: 3000,          // Cambia cada 3 segundos
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            breakpoints: {
+            // Cuando la pantalla sea grande (PC), muestra 2 fotos
+            768: {
+                slidesPerView: 2,
+                spaceBetween: 30,
+            },
+            },
+        });
+</script>
+
+</body>
+
+<!--PIE DE PAGINA-->
+<footer class="bg-gray-950 border-t border-gray-900 pt-16 pb-8 px-6">
+    <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+            
+            <div class="space-y-4">
+                <h3 class="text-2xl font-black italic tracking-tighter text-white uppercase">
+                    Culichi <span class="text-culichiRed">Detail</span>
+                </h3>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                   
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-white font-bold uppercase tracking-widest text-sm border-b border-culichiRed pb-2 inline-block">Contacto</h4>
+                <ul class="space-y-3">
+                    <li>
+                        <a href="https://www.tiktok.com/@culichi_details?_r=1&_t=ZS-93DfnYiMMk8" target="_blank" class="flex items-center text-gray-400 hover:text-white transition-colors group">
+                            <i class="fab fa-tiktok text-culichiRed mr-3 text-lg group-hover:scale-110 transition-transform"></i>
+                            <span class="text-sm">@culichi_details</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://instagram.com/culichi_details/" target="_blank" class="flex items-center text-gray-400 hover:text-white transition-colors group">
+                            <i class="fab fa-instagram text-culichiRed mr-3 text-lg group-hover:scale-110 transition-transform"></i>
+                            <span class="text-sm">@culichi_detail</span>
+                        </a>
+                    </li>
+                    <li class="flex items-center text-gray-400">
+                        <i class="fas fa-map-marker-alt text-culichiRed mr-3 text-lg"></i>
+                        <span class="text-sm">Culiacán, Sinaloa, México</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-white font-bold uppercase tracking-widest text-sm border-b border-culichiRed pb-2 inline-block">Horario de Atención</h4>
+                <ul class="text-sm text-gray-500 space-y-2">
+                    <li class="flex justify-between"><span>Lunes - Domingo:</span> <span class="text-white">7:00 AM - 6:00 PM</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <hr class="border-gray-900 mb-8">
+
+        <div class="flex flex-col md:row justify-between items-center gap-4">
+            <p class="text-gray-600 text-[10px] uppercase tracking-widest text-center">
+                © 2026 CULICHI DETAIL - TODOS LOS DERECHOS RESERVADOS.
+            </p>
+            <div class="flex gap-6">
+                <a href="#" class="text-gray-600 hover:text-white text-[10px] uppercase tracking-widest transition-colors">Privacidad</a>
+                <a href="#" class="text-gray-600 hover:text-white text-[10px] uppercase tracking-widest transition-colors">Términos</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</html>
