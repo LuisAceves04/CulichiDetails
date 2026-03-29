@@ -1,0 +1,27 @@
+{
+  "name": "culichi-details",
+  "version": "1.0.0",
+  "description": "Culichi Details - Servicio de detallado automotriz en Culiacán",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild analytics.js --bundle --outfile=dist/analytics.bundle.js --format=iife",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuisAceves04/CulichiDetails.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LuisAceves04/CulichiDetails/issues"
+  },
+  "homepage": "https://github.com/LuisAceves04/CulichiDetails#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.4"
+  }
+}
